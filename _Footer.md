@@ -1,3 +1,1 @@
-# вапапапапа
-## стреляй папапа
-### 33333333
+https://github.com/Vital31/ProektTP.wiki.git
