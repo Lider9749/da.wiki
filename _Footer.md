@@ -1,1 +1,1 @@
-https://github.com/Vital31/ProektTP.wiki.git
+get clone https://github.com/Vital31/ProektTP.wiki.git
